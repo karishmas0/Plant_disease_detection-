@@ -1,0 +1,18 @@
+{
+  "num_classes": 38,
+  "full_dataset_size": 54305,
+  "subset_size": 54305,
+  "subset_pct_of_full": 100.0,
+  "train_images": 37997,
+  "val_images": 8129,
+  "test_images": 8179,
+  "epochs": 8,
+  "best_epoch": 8,
+  "best_val_accuracy": 0.9886,
+  "test_accuracy": 0.9899,
+  "test_macro_f1": 0.986,
+  "test_weighted_f1": 0.9898,
+  "training_seconds": 1028.6,
+  "trainable_params": 8413222,
+  "total_params": 11196006
+}
